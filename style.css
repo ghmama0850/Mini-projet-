@@ -1,0 +1,294 @@
+/* Variables de couleur pour une gestion facile */
+:root {
+    --header-bg: #ffffff;
+    --body-bg: #f0f0f0; /* Blanc de degré inférieur */
+    --text-color: #000000;
+    --footer-bg: #333333; /* Noir clair non foncé */
+    --footer-text-color: #ffffff;
+    --primary-font: 'Montserrat', sans-serif;
+}
+/* Style de base */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #fafafa; 
+    color: #000;
+    margin: 0;
+    padding-top: 80px; /* Espace pour le header fixe */
+    line-height: 1.6; /*l’espacement entre les lignes de texte--font-size: 16px-->16 × 1.6 = 26px entre les lignes*/
+}
+h1, h2, h3 { font-family: 'Cinzel', serif; }
+/* Header */
+.main-header {
+    background-color: var(--header-bg);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);/*2 pour l'effet de frottement, 5 pour le floue*/
+}
+.brand-name {
+    font-size: 40px;
+    color: var(--text-color);
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2); 
+    margin: 0;
+    justify-content: center;
+}
+.imglogo {
+    border-radius: 150px;
+    width: 80px; 
+    height: 80px; 
+    padding: 10px;
+}
+/*Fin Header*/
+/* Navigation */
+.nav-list {
+    list-style: none;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    gap: 20px; /*20px horizontal et vertical*/
+    padding: 0 30px;
+}
+.nav-list a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: #000000;
+}
+.nav-list a:hover {
+    color: #888;
+}
+/*fin Navigation*/
+/* Main Content */
+main {
+    padding: 20px;/*le contenu ne touche pas les bords*/
+} /*fin main*/
+/* Page d'accueil */
+.prm-section {   
+    width: 100%;
+    height: 700px;
+}
+.prm-section img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover; /*Remplis tout le conteneur, coupe ce qui dépasse, garde les proportions*/
+}
+.prm-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: rgb(255, 252, 252);
+}
+.prm-text h2 {
+    font-size: 64px;
+    font-weight: 900;
+    margin: 0;
+}
+.prm-text p {
+    font-size: 24px;
+    font-style: italic;
+}
+.description-section, .product-list-section {
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+.description-section h3, .product-list-section h3 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.creators {
+    margin-top: 30px;
+    font-style: italic;
+}
+.product-categories {
+    display: flex;
+    justify-content: space-around;/*Mets de l’espace égal autour de chaque élément*/
+    text-align: left;
+    margin-top: 20px;
+}
+.category h4 {
+    font-weight: bold;
+    border-bottom: 2px solid var(--text-color);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+.category ul {
+    list-style: none;
+    padding: 0;
+}
+.category a {
+    text-decoration: none;
+    color: var(--text-color);
+    transition: transform 0.2s ease;
+    display: inline-block;
+}
+.category a:hover {
+    transform: translateX(5px);/*Déplace cet élément de 5px vers la droite*/
+    font-weight: bold;
+}
+/*Fin Acceuil*/
+/* Page Contact */
+.contact-info, .contact-form {
+    flex: 1;
+}
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.contact-form {
+    background: #ffffff;
+    padding: 3.5rem 3rem;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+    transition: transform 0.4s ease;
+}
+.contact-form .form-control,
+.contact-form .form-select {
+    border-radius: 12px;
+    padding: 14px 18px;
+    font-size: 1.1rem;
+    border: 1.5px solid #ddd;
+    transition: all 0.3s ease;
+}
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 4px rgba(0,0,0,0.08);
+    transform: scale(1.01);
+}
+.contact-form label {
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+/* Bouton d'envoi */
+.btn-send {
+    background: #000;
+    color: white;
+    padding: 14px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: all 0.4s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.btn-send:hover {
+    background: #1a1a1a; 
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+.btn-send i {
+    transition: transform 0.3s ease;
+}
+.btn-send:hover i {
+    transform: translateX(5px);
+}
+/* Infos contact */
+.contact-info {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 16px;
+    font-size: 1.1rem;
+}
+/* Responsive */
+.container {
+  width: 100%;
+  max-width: 1140px;     /* sur desktop */
+  margin: 0 auto;        /* centré */
+  padding: 0 15px;       /* espaces latéraux */
+}
+/* Conteneur du bloc */
+.text-center {
+    text-align: center !important;
+}
+/* Titre principal */
+.display-5 {
+    font-size: calc(1.425rem + 2.1vw); /* Responsive : 2.5rem → 3.5rem */
+    font-weight: 300;
+    line-height: 1.2;
+}
+/* Footer */
+footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text-color);
+    text-align: center;
+    padding: 20px 0;
+}
+.social-links a {
+    color: var(--footer-text-color);
+    text-decoration: none;
+    font-size: 28.8px;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+.social-links a:hover {
+    color: #aaaaaab5;
+}
+.nav-list-produits {
+    list-style: none;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    gap: 20px; /*20px horizontal et vertical*/
+    justify-content: center;
+}
+.nav-list-produits a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: #040404;
+}
+.nav-list-produits a:hover {
+    color: #888;
+}
+/* Page Produits */
+.product-grid-section {
+    margin-bottom: 60px;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.product-card {
+    background: var(--header-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+}
+.product-card img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+}
+.product-card p {
+    font-size: 1.1rem;
+    margin: 15px 0 10px;
+    font-weight: bold;
+}
+

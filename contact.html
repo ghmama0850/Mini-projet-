@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="contacte" content="page de contact">
+    <title>L'Aura Royale - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Accueil</a></li>
+                 <li><a href="catalogue.html">Catalogue</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1 class="brand-name">L'Aura Royale</h1>
+        <img src="c:\Users\hp\Documents\chaussures\WhatsApp Image 2025-11-24 à 10.01.27_4a854224.jpg" class="imglogo">
+    </header>
+    <main>
+        <section class="prm-section">
+            <img src="c:\Users\hp\Documents\chaussures\WhatsApp Image 2025-11-24 à 10.10.46_b596c749.jpg">
+                <div class="prm-text">
+                <h2>Contactez-nous</h2>
+                <p>Nous sommes à votre écoute</p>
+            </div>
+        </section>
+        <section>
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="display-5 fw-bold">Envoyez-nous un message</h2>
+                        <p>Une question ? Un projet ? Nous vous répondons sous 24h.</p>
+                </div>
+                <form id="contactForm" class="contact-form">                        
+                    <label for="name" class="form-label">Nom complet</label>
+                    <input type="text" class="form-control form-control-lg" id="name" placeholder="Votre nom" required>
+                    Veuillez entrer votre nom.                          
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control form-control-lg" id="email" placeholder="votre@email.com" required>
+                    Veuiller entrer votre email.                                                   
+                    <label for="subject" class="form-label">Sujet</label>
+                    <select class="form-select form-select-lg" id="subject" required>
+                        <option>Choisissez...</option>
+                        <option>Demande d'information</option>
+                        <option>Partenariat</option>
+                        <option>Support client</option>
+                        <option>Autre</option>
+                    </select><br>
+                    Sélectionnez un sujet.                            
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control form-control-lg" id="message" rows="6" placeholder="Votre message..." required></textarea>
+                    Écrivez votre message.                          
+                    <div class="text-center">
+                        <button type="submit" class="btn-send">
+                            <i class="fas fa-paper-plane"></i>Envoyer
+                        </button>
+                    </div>
+                    </form>
+                <div class="contact-info text-center ">
+                    <p>
+                        <i class="fas fa-envelope"></i> l'aura_royale_2025@gmail.com &nbsp;&nbsp;&nbsp;
+                        <i class="fas fa-phone"></i> +212 6 88 89 18 73&nbsp;&nbsp;&nbsp;
+                        <i class="fas fa-phone"></i> +212 7 16 28 88 70
+                    </p>
+                </div>           
+            </div>
+        </section>
+    </main>    
+    <footer class="text-center">
+        <div class="social-links">
+            <a href="https://www.instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.telegram.com" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a>
+            <a href="https://www.twitter.com" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+    <script src="script.js"></script> 
+</body>
+</html>
